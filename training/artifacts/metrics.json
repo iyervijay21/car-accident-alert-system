@@ -1,0 +1,34 @@
+{
+  "float32": {
+    "accuracy": 0.9933333333333333,
+    "precision": 0.9977973568281938,
+    "recall": 0.9805194805194806,
+    "false_alarms": 1,
+    "missed_crashes": 9
+  },
+  "int8_tflite": {
+    "accuracy": 0.9946666666666667,
+    "precision": 0.9978070175438597,
+    "recall": 0.9848484848484849,
+    "false_alarms": 1,
+    "missed_crashes": 7
+  },
+  "int8_tflite_at_device_threshold_0.8": {
+    "accuracy": 0.9946666666666667,
+    "precision": 0.9978070175438597,
+    "recall": 0.9848484848484849,
+    "false_alarms": 1,
+    "missed_crashes": 7
+  },
+  "alert_rate_per_event_at_0.8": {
+    "crash": 0.9848484848484849,
+    "curb": 0.0,
+    "hard_brake": 0.0,
+    "normal": 0.0,
+    "pothole": 0.005154639175257732,
+    "rough_road": 0.0
+  },
+  "model_bytes": 631720,
+  "parameters": 3393,
+  "test_windows": 1500
+}
